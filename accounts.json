@@ -1,0 +1,93 @@
+{
+  "vitor": {
+    "password": "7b827bc16e9e53a5f16aa71cbef3f22e7c293ba056ec033b2f171007266146d7",
+    "kills": {
+      "goblin": 0,
+      "spider": 3,
+      "orc": 0,
+      "boss": 0
+    },
+    "custom": {
+      "skin_color": [
+        80,
+        80,
+        80
+      ],
+      "shirt_color": [
+        80,
+        80,
+        80
+      ],
+      "pants_color": [
+        80,
+        80,
+        80
+      ],
+      "shoes_color": [
+        80,
+        80,
+        80
+      ],
+      "hair_color": [
+        80,
+        80,
+        80
+      ],
+      "name": "vitor"
+    },
+    "resources": {
+      "gold": 131,
+      "wood": 22,
+      "gems": 0
+    },
+    "equipment": {
+      "weapon": null,
+      "shield": null
+    },
+    "position": {
+      "col": 0,
+      "row": 0,
+      "x": 454,
+      "y": 334
+    },
+    "schema_version": 1
+  },
+  "Player1": {
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "custom": {},
+    "resources": {
+      "gold": 80,
+      "gems": 10,
+      "wood": 6
+    },
+    "equipment": {
+      "weapon": null,
+      "shield": null
+    },
+    "position": {
+      "col": 0,
+      "row": 0,
+      "x": 0,
+      "y": 0
+    },
+    "kills": {},
+    "quests": {}
+  },
+  "default": {
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "custom": {},
+    "resources": {
+      "gold": 33,
+      "wood": 6,
+      "gems": 300
+    },
+    "equipment": {},
+    "position": {
+      "col": 0,
+      "row": 0,
+      "x": 0,
+      "y": 0
+    },
+    "kills": {}
+  }
+}
